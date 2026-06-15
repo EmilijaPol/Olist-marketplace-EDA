@@ -24,29 +24,12 @@ The goal of the project is:
 
 * `olist_marketplace_eda_notebook.ipynb` - main notebook
 * `datasets` folder - datasets used in analysis
-* `requirements.txt` - required Python libraries
-
-## How to Run
-
-1. Clone or download the repository
-2. Install required libraries:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Open the notebook in Jupyter Notebook or Google Colab
-4. Run the cells
+* 'requirements.txt' - required Python libraries
+* 'README.md' - readme file
 
 ## Results
 
-Briefly describe what you discovered or created.
-
-Example:
-
-* identified trends in the dataset of categorical, numerical and datetime features
-* created visualizations 
-* cleaned and analyzed data
-
-## Author
-
-Your name
+* cleaned data, changed data types
+* identified trends in the dataset of categorical, numeric and datetime features
+* created visualizations for categorical, numeric and datetime features
+* provided insights about the features
