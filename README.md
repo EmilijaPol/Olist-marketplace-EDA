@@ -6,11 +6,11 @@ This notebook analyzes public Olist marketplace dataset from Kaggle using Python
 
 The goal of the project is:
 
-* univariate analysis
-* visualize trends
-* practice Python/data analysis skills
+* univariate analysis of features
+* visualization of trends 
+* practice of Python and data analysis skills
 
-## Tools Used
+## Tools 
 
 * Python
 * Jupyter Notebook
@@ -20,12 +20,12 @@ The goal of the project is:
 * seaborn
 * SQL
 
-## Project Files
+## Files
 
 * `olist_marketplace_eda_notebook.ipynb` - main notebook
 * `datasets` folder - datasets used in analysis
-* 'requirements.txt' - required Python libraries
-* 'README.md' - readme file
+* `requirements.txt` - required Python libraries
+* `README.md` - readme file
 
 ## Results
 
